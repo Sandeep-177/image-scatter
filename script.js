@@ -1,6 +1,13 @@
 let parent = document.querySelector(".parent");
 let child = document.querySelectorAll(".images");
 
+child.forEach((element,index) => {
+    let x= index%4;
+    let y= Math.floor(index/4);
+
+    element.style.backgroundPosition=`${-x * 100}px ${-y * 150}px`
+});
+
 parent.addEventListener("mouseenter", () => {
   child.forEach((elem) => {
 
